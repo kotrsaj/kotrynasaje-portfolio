@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kotryna Saje - Flames to dust, 2023</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&display=swap" rel="stylesheet">
+  <style>body { font-family: 'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif; }</style>
+</head>
+<body>
+  <!-- Mobile Nav -->
+  <div class="mobile-nav" id="mobileNav">
+    <button class="close-btn" onclick="document.getElementById('mobileNav').classList.remove('open')">&times;</button>
+    <a href="index.html">Home</a>
+    <a href="flames-to-dust-2023.html" class="active">Flames to dust, 2023</a>
+    <a href="thoughts-by-exchange-student-2022.html">Thoughts by exchange student, 2022</a>
+    <a href="artist-cv.html">Artist CV</a>
+    <a href="prints.html">Prints</a>
+    <a href="contacts.html">Contact</a>
+  </div>
+
+  <header class="site-header">
+    <nav class="nav-container">
+      <a href="index.html">Home</a>
+      <div class="dropdown-wrap nav-dropdown">
+        <span class="dropdown-toggle active" onclick="this.parentElement.classList.toggle('open')">Artworks</span>
+        <div class="dropdown-menu">
+          <a href="flames-to-dust-2023.html">Flames to dust, 2023</a>
+          <a href="thoughts-by-exchange-student-2022.html">Thoughts by exchange student, 2022</a>
+        </div>
+      </div>
+      <a href="artist-cv.html">Artist CV</a>
+      <a href="prints.html">Prints</a>
+      <a href="contacts.html">Contact</a>
+    </nav>
+    <div class="hamburger-wrap" onclick="document.getElementById('mobileNav').classList.add('open')">
+      <div class="hamburger"><i></i><i></i><i></i></div>
+    </div>
+  </header>
+  <div class="header-placeholder"></div>
+
+  <div class="cv-hero">
+    <h1>Flames to dust</h1>
+    <p class="cv-tagline">Installation &mdash; 2023</p>
+  </div>
+
+  <hr class="cv-divider">
+
+  <div class="flames-gallery">
+    <div class="flames-row">
+      <div class="flames-swap">
+        <img src="images/flames-01.jpg" alt="Flames to dust - red light" class="flames-img-default" loading="lazy">
+        <img src="images/flames-02.jpg" alt="Flames to dust - blue light" class="flames-img-hover" loading="lazy">
+      </div>
+      <div class="flames-swap">
+        <img src="images/flames-03.png" alt="Flames to dust - red detail" class="flames-img-default" loading="lazy">
+        <img src="images/flames-03-blue.png" alt="Flames to dust - blue detail" class="flames-img-hover" loading="lazy">
+      </div>
+      <div class="flames-swap">
+        <img src="images/flames-04.png" alt="Flames to dust - red basket" class="flames-img-default" loading="lazy">
+        <img src="images/flames-04-blue.png" alt="Flames to dust - blue basket" class="flames-img-hover" loading="lazy">
+      </div>
+    </div>
+  </div>
+
+  <div class="text-module project-description">
+    <p>The work speaks of human memories, immortalised in their accumulated things. Upon entering the space, the viewer was immersed in a variety of sounds and objects, which leads to emotions steeped in nostalgia and realisation of one's own transience:</p>
+    <p class="project-quote">Feel and forget, submerge and remember. What was accumulated, what is hidden, what is important and what is not. What you regret, what will not come back to you, what you will not embrace anymore. What kinds of emotions: pain, vulnerability, solitude, anger, euphoria, inspiration, intimacy. Everything fits in one box, sound and colour.</p>
+  </div>
+
+  <div class="video-module video-feature">
+    <div class="video-wrapper">
+      <iframe title="Video Player" src="https://www-ccv.adobe.io/v1/player/ccv/BgyRnMYWPn2/embed?bgcolor=%23191919&lazyLoading=true&api_key=BehancePro2View" allowfullscreen></iframe>
+    </div>
+  </div>
+
+  <div class="text-module project-description">
+    <p style="display:none">&nbsp;</p>
+    <p class="project-meta">Hills and Ravines &middot; 2023 &middot; Vilnius, Lithuania</p>
+  </div>
+
+  <footer class="site-footer">
+  </footer>
+  <script>document.addEventListener('click',function(e){document.querySelectorAll('.dropdown-wrap').forEach(function(d){if(!d.contains(e.target))d.classList.remove('open')})});</script>
+  <script src="js/dark-mode.js"></script>
+</body>
+</html>

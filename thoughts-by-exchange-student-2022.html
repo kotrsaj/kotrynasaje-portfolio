@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kotryna Saje - Thoughts by exchange student, 2022</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&display=swap" rel="stylesheet">
+  <style>body { font-family: 'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif; }</style>
+</head>
+<body>
+  <!-- Mobile Nav -->
+  <div class="mobile-nav" id="mobileNav">
+    <button class="close-btn" onclick="document.getElementById('mobileNav').classList.remove('open')">&times;</button>
+    <a href="index.html">Home</a>
+    <a href="flames-to-dust-2023.html">Flames to dust, 2023</a>
+    <a href="thoughts-by-exchange-student-2022.html" class="active">Thoughts by exchange student, 2022</a>
+    <a href="artist-cv.html">Artist CV</a>
+    <a href="prints.html">Prints</a>
+    <a href="contacts.html">Contact</a>
+  </div>
+
+  <header class="site-header">
+    <nav class="nav-container">
+      <a href="index.html">Home</a>
+      <div class="dropdown-wrap nav-dropdown">
+        <span class="dropdown-toggle active" onclick="this.parentElement.classList.toggle('open')">Artworks</span>
+        <div class="dropdown-menu">
+          <a href="flames-to-dust-2023.html">Flames to dust, 2023</a>
+          <a href="thoughts-by-exchange-student-2022.html">Thoughts by exchange student, 2022</a>
+        </div>
+      </div>
+      <a href="artist-cv.html">Artist CV</a>
+      <a href="prints.html">Prints</a>
+      <a href="contacts.html">Contact</a>
+    </nav>
+    <div class="hamburger-wrap" onclick="document.getElementById('mobileNav').classList.add('open')">
+      <div class="hamburger"><i></i><i></i><i></i></div>
+    </div>
+  </header>
+  <div class="header-placeholder"></div>
+
+  <div class="cv-hero">
+    <h1>Thoughts by exchange student</h1>
+    <p class="cv-tagline">Photobook &mdash; 2022</p>
+  </div>
+
+  <hr class="cv-divider">
+
+  <div class="photo-grid" id="photoGrid">
+    <div class="grid-item" onclick="openLightbox(0)">
+      <img src="images/photo-01.png" alt="Photo 1" loading="lazy">
+    </div>
+    <div class="grid-item" onclick="openLightbox(1)">
+      <img src="images/photo-02.png" alt="Photo 2" loading="lazy">
+    </div>
+    <div class="grid-item" onclick="openLightbox(2)">
+      <img src="images/photo-03.png" alt="Photo 3" loading="lazy">
+    </div>
+    <div class="grid-item" onclick="openLightbox(3)">
+      <img src="images/photo-04.png" alt="Photo 4" loading="lazy">
+    </div>
+    <div class="grid-item" onclick="openLightbox(4)">
+      <img src="images/photo-05.png" alt="Photo 5" loading="lazy">
+    </div>
+    <div class="grid-item" onclick="openLightbox(5)">
+      <img src="images/photo-06.png" alt="Photo 6" loading="lazy">
+    </div>
+    <div class="grid-item" onclick="openLightbox(6)">
+      <img src="images/photo-07.png" alt="Photo 7" loading="lazy">
+    </div>
+    <div class="grid-item" onclick="openLightbox(7)">
+      <img src="images/photo-08.png" alt="Photo 8" loading="lazy">
+    </div>
+    <div class="grid-item" onclick="openLightbox(8)">
+      <img src="images/photo-09.png" alt="Photo 9" loading="lazy">
+    </div>
+    <div class="grid-item" onclick="openLightbox(9)">
+      <img src="images/photo-10.png" alt="Photo 10" loading="lazy">
+    </div>
+    <div class="grid-item" onclick="openLightbox(10)">
+      <img src="images/photo-11.png" alt="Photo 11" loading="lazy">
+    </div>
+    <div class="grid-item" onclick="openLightbox(11)">
+      <img src="images/photo-12.png" alt="Photo 12" loading="lazy">
+    </div>
+    <div class="grid-item" onclick="openLightbox(12)">
+      <img src="images/photo-13.png" alt="Photo 13" loading="lazy">
+    </div>
+    <div class="grid-item" onclick="openLightbox(13)">
+      <img src="images/photo-14.png" alt="Photo 14" loading="lazy">
+    </div>
+    <div class="grid-item" onclick="openLightbox(14)">
+      <img src="images/photo-15.png" alt="Photo 15" loading="lazy">
+    </div>
+    <div class="grid-item" onclick="openLightbox(15)">
+      <img src="images/photo-16.png" alt="Photo 16" loading="lazy">
+    </div>
+    <div class="grid-item" onclick="openLightbox(16)">
+      <img src="images/photo-17.png" alt="Photo 17" loading="lazy">
+    </div>
+    <div class="grid-item" onclick="openLightbox(17)">
+      <img src="images/photo-18.png" alt="Photo 18" loading="lazy">
+    </div>
+    <div class="grid-item" onclick="openLightbox(18)">
+      <img src="images/photo-19.png" alt="Photo 19" loading="lazy">
+    </div>
+    <div class="grid-item" onclick="openLightbox(19)">
+      <img src="images/photo-20.png" alt="Photo 20" loading="lazy">
+    </div>
+  </div>
+
+  <!-- Lightbox -->
+  <div class="lightbox-overlay" id="lightbox">
+    <button class="lightbox-close" onclick="closeLightbox()">&times;</button>
+    <button class="lightbox-prev" onclick="navigateLightbox(-1)">&#8249;</button>
+    <img id="lightboxImg" src="" alt="Lightbox image">
+    <button class="lightbox-next" onclick="navigateLightbox(1)">&#8250;</button>
+  </div>
+
+  <div class="text-module project-description">
+    <p>Created during exchange studies in Rovaniemi, this project reflects a personal journey of overcoming self-criticism, adapting to life within the Arctic Circle, and finding creative freedom far from institutional pressures.</p>
+    <p>For years, I focused on portraying the stories of others but rarely expressed my own. This project became a safe space to share my innermost thoughts. The result is a book of photographs accompanied by diary-like narratives &mdash; honest, personal, and unfiltered.</p>
+    <p class="project-meta">Photography Exhibition &middot; 2022 &middot; Rovaniemi, Finland</p>
+  </div>
+
+  <footer class="site-footer">
+  </footer>
+
+  <script>
+    let currentIndex = 0;
+    const images = document.querySelectorAll('#photoGrid .grid-item img');
+    const imageSrcs = Array.from(images).map(img => img.src);
+
+    function openLightbox(index) {
+      currentIndex = index;
+      document.getElementById('lightboxImg').src = imageSrcs[currentIndex];
+      document.getElementById('lightbox').classList.add('active');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeLightbox() {
+      document.getElementById('lightbox').classList.remove('active');
+      document.body.style.overflow = '';
+    }
+
+    function navigateLightbox(direction) {
+      currentIndex = (currentIndex + direction + imageSrcs.length) % imageSrcs.length;
+      document.getElementById('lightboxImg').src = imageSrcs[currentIndex];
+    }
+
+    document.getElementById('lightbox').addEventListener('click', function(e) {
+      if (e.target === this) closeLightbox();
+    });
+
+    document.addEventListener('keydown', function(e) {
+      if (!document.getElementById('lightbox').classList.contains('active')) return;
+      if (e.key === 'Escape') closeLightbox();
+      if (e.key === 'ArrowLeft') navigateLightbox(-1);
+      if (e.key === 'ArrowRight') navigateLightbox(1);
+    });
+  </script>
+  <script>document.addEventListener('click',function(e){document.querySelectorAll('.dropdown-wrap').forEach(function(d){if(!d.contains(e.target))d.classList.remove('open')})});</script>
+  <script src="js/dark-mode.js"></script>
+</body>
+</html>
