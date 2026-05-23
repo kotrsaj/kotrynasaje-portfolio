@@ -12,27 +12,29 @@
   <!-- Mobile Nav -->
   <div class="mobile-nav" id="mobileNav">
     <button class="close-btn" onclick="document.getElementById('mobileNav').classList.remove('open')">&times;</button>
-    <a href="index.html">Home</a>
-    <a href="flames-to-dust-2023.html">Flames to dust, 2023</a>
+    <a href="index.html" data-en="Home" data-lt="Pagrindinis">Home</a>
+    <a href="under-the-skin-2026.html" data-en="Under the skin, 2026" data-lt="Po oda, 2026">Under the skin, 2026</a>
+    <a href="flames-to-dust-2023.html" data-en="Flames to dust, 2023" data-lt="Virsmas į dulkes, 2023">Flames to dust, 2023</a>
     <a href="thoughts-by-exchange-student-2022.html" class="active">Thoughts by exchange student, 2022</a>
-    <a href="artist-cv.html">Artist CV</a>
-    <a href="prints.html">Prints</a>
-    <a href="contacts.html">Contact</a>
+    <a href="artist-cv.html" data-en="Artist CV" data-lt="Menininko CV">Artist CV</a>
+    <a href="prints.html" data-en="Prints" data-lt="E-parduotuvė">Prints</a>
+    <a href="contacts.html" data-en="Contact" data-lt="Kontaktai">Contact</a>
   </div>
 
   <header class="site-header">
     <nav class="nav-container">
-      <a href="index.html">Home</a>
+      <a href="index.html" data-en="Home" data-lt="Pagrindinis">Home</a>
       <div class="dropdown-wrap nav-dropdown">
-        <span class="dropdown-toggle active" onclick="this.parentElement.classList.toggle('open')">Artworks</span>
+        <span class="dropdown-toggle active" onclick="this.parentElement.classList.toggle('open')" data-en="Artworks" data-lt="Meno darbai">Artworks</span>
         <div class="dropdown-menu">
-          <a href="flames-to-dust-2023.html">Flames to dust, 2023</a>
+          <a href="under-the-skin-2026.html" data-en="Under the skin, 2026" data-lt="Po oda, 2026">Under the skin, 2026</a>
+          <a href="flames-to-dust-2023.html" data-en="Flames to dust, 2023" data-lt="Virsmas į dulkes, 2023">Flames to dust, 2023</a>
           <a href="thoughts-by-exchange-student-2022.html">Thoughts by exchange student, 2022</a>
         </div>
       </div>
-      <a href="artist-cv.html">Artist CV</a>
-      <a href="prints.html">Prints</a>
-      <a href="contacts.html">Contact</a>
+      <a href="artist-cv.html" data-en="Artist CV" data-lt="Menininko CV">Artist CV</a>
+      <a href="prints.html" data-en="Prints" data-lt="E-parduotuvė">Prints</a>
+      <a href="contacts.html" data-en="Contact" data-lt="Kontaktai">Contact</a>
     </nav>
     <div class="hamburger-wrap" onclick="document.getElementById('mobileNav').classList.add('open')">
       <div class="hamburger"><i></i><i></i><i></i></div>
@@ -42,7 +44,7 @@
 
   <div class="cv-hero">
     <h1>Thoughts by exchange student</h1>
-    <p class="cv-tagline">Photobook &mdash; 2022</p>
+    <p class="cv-tagline" data-en="Photobook &mdash; 2022" data-lt="Foto knyga &mdash; 2022">Photobook &mdash; 2022</p>
   </div>
 
   <hr class="cv-divider">
@@ -119,9 +121,9 @@
   </div>
 
   <div class="text-module project-description">
-    <p>Created during exchange studies in Rovaniemi, this project reflects a personal journey of overcoming self-criticism, adapting to life within the Arctic Circle, and finding creative freedom far from institutional pressures.</p>
-    <p>For years, I focused on portraying the stories of others but rarely expressed my own. This project became a safe space to share my innermost thoughts. The result is a book of photographs accompanied by diary-like narratives &mdash; honest, personal, and unfiltered.</p>
-    <p class="project-meta">Photography Exhibition &middot; 2022 &middot; Rovaniemi, Finland</p>
+    <p data-en="Created during exchange studies in Rovaniemi, this project reflects a personal journey of overcoming self-criticism, adapting to life within the Arctic Circle, and finding creative freedom far from institutional pressures." data-lt="Šis projektas, sukurtas studijų mainų metu Rovaniemyje, atspindi asmeninę kelionę įveikiant savikritiką, prisitaikant prie gyvenimo už poliarinio rato ir ieškant kūrybinės laisvės toli nuo institucinio spaudimo.">Created during exchange studies in Rovaniemi, this project reflects a personal journey of overcoming self-criticism, adapting to life within the Arctic Circle, and finding creative freedom far from institutional pressures.</p>
+    <p data-en="For years, I focused on portraying the stories of others but rarely expressed my own. This project became a safe space to share my innermost thoughts. The result is a book of photographs accompanied by diary-like narratives &mdash; honest, personal, and unfiltered." data-lt="Daugelį metų daugiausia dėmesio skyriau kitų istorijų perteikimui, bet retai išreikšdavau savąsias. Šis projektas tapo saugia erdve dalintis giliausiomis mintimis. Rezultatas &ndash; fotografijų knyga, lydima dienoraščio tipo pasakojimų &ndash; asmeniškų ir nefiltruotų.">For years, I focused on portraying the stories of others but rarely expressed my own. This project became a safe space to share my innermost thoughts. The result is a book of photographs accompanied by diary-like narratives &mdash; honest, personal, and unfiltered.</p>
+    <p class="project-meta" data-en="Photography Exhibition &middot; 2022 &middot; Rovaniemi, Finland" data-lt="Foto paroda &middot; 2022 &middot; Rovaniemis, Suomija">Photography Exhibition &middot; 2022 &middot; Rovaniemi, Finland</p>
   </div>
 
   <footer class="site-footer">
@@ -162,5 +164,6 @@
   </script>
   <script>document.addEventListener('click',function(e){document.querySelectorAll('.dropdown-wrap').forEach(function(d){if(!d.contains(e.target))d.classList.remove('open')})});</script>
   <script src="js/dark-mode.js"></script>
+  <script src="js/lang-switch.js"></script>
 </body>
 </html>

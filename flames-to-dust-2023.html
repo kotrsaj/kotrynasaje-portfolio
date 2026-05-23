@@ -12,27 +12,29 @@
   <!-- Mobile Nav -->
   <div class="mobile-nav" id="mobileNav">
     <button class="close-btn" onclick="document.getElementById('mobileNav').classList.remove('open')">&times;</button>
-    <a href="index.html">Home</a>
-    <a href="flames-to-dust-2023.html" class="active">Flames to dust, 2023</a>
+    <a href="index.html" data-en="Home" data-lt="Pagrindinis">Home</a>
+    <a href="under-the-skin-2026.html" data-en="Under the skin, 2026" data-lt="Po oda, 2026">Under the skin, 2026</a>
+    <a href="flames-to-dust-2023.html" class="active" data-en="Flames to dust, 2023" data-lt="Virsmas į dulkes, 2023">Flames to dust, 2023</a>
     <a href="thoughts-by-exchange-student-2022.html">Thoughts by exchange student, 2022</a>
-    <a href="artist-cv.html">Artist CV</a>
-    <a href="prints.html">Prints</a>
-    <a href="contacts.html">Contact</a>
+    <a href="artist-cv.html" data-en="Artist CV" data-lt="Menininko CV">Artist CV</a>
+    <a href="prints.html" data-en="Prints" data-lt="E-parduotuvė">Prints</a>
+    <a href="contacts.html" data-en="Contact" data-lt="Kontaktai">Contact</a>
   </div>
 
   <header class="site-header">
     <nav class="nav-container">
-      <a href="index.html">Home</a>
+      <a href="index.html" data-en="Home" data-lt="Pagrindinis">Home</a>
       <div class="dropdown-wrap nav-dropdown">
-        <span class="dropdown-toggle active" onclick="this.parentElement.classList.toggle('open')">Artworks</span>
+        <span class="dropdown-toggle active" onclick="this.parentElement.classList.toggle('open')" data-en="Artworks" data-lt="Meno darbai">Artworks</span>
         <div class="dropdown-menu">
-          <a href="flames-to-dust-2023.html">Flames to dust, 2023</a>
+          <a href="under-the-skin-2026.html" data-en="Under the skin, 2026" data-lt="Po oda, 2026">Under the skin, 2026</a>
+          <a href="flames-to-dust-2023.html" data-en="Flames to dust, 2023" data-lt="Virsmas į dulkes, 2023">Flames to dust, 2023</a>
           <a href="thoughts-by-exchange-student-2022.html">Thoughts by exchange student, 2022</a>
         </div>
       </div>
-      <a href="artist-cv.html">Artist CV</a>
-      <a href="prints.html">Prints</a>
-      <a href="contacts.html">Contact</a>
+      <a href="artist-cv.html" data-en="Artist CV" data-lt="Menininko CV">Artist CV</a>
+      <a href="prints.html" data-en="Prints" data-lt="E-parduotuvė">Prints</a>
+      <a href="contacts.html" data-en="Contact" data-lt="Kontaktai">Contact</a>
     </nav>
     <div class="hamburger-wrap" onclick="document.getElementById('mobileNav').classList.add('open')">
       <div class="hamburger"><i></i><i></i><i></i></div>
@@ -41,8 +43,8 @@
   <div class="header-placeholder"></div>
 
   <div class="cv-hero">
-    <h1>Flames to dust</h1>
-    <p class="cv-tagline">Installation &mdash; 2023</p>
+    <h1 data-en="Flames to dust" data-lt="Virsmas į dulkes">Flames to dust</h1>
+    <p class="cv-tagline" data-en="Installation &mdash; 2023" data-lt="Instaliacija &mdash; 2023">Installation &mdash; 2023</p>
   </div>
 
   <hr class="cv-divider">
@@ -65,8 +67,9 @@
   </div>
 
   <div class="text-module project-description">
-    <p>The work speaks of human memories, immortalised in their accumulated things. Upon entering the space, the viewer was immersed in a variety of sounds and objects, which leads to emotions steeped in nostalgia and realisation of one's own transience:</p>
-    <p class="project-quote">Feel and forget, submerge and remember. What was accumulated, what is hidden, what is important and what is not. What you regret, what will not come back to you, what you will not embrace anymore. What kinds of emotions: pain, vulnerability, solitude, anger, euphoria, inspiration, intimacy. Everything fits in one box, sound and colour.</p>
+    <h2 class="project-heading" data-en="Concept" data-lt="Konceptas">Concept</h2>
+    <p data-en="The work speaks of human memories, immortalised in their accumulated things. Upon entering the space, the viewer was immersed in a variety of sounds and objects, which leads to emotions steeped in nostalgia and realisation of one's own transience:" data-lt="Kūrinys &quot;Virsmas į dulkes&quot; - apie žmonių prisiminimus, įamžintus jų sukauptuose daiktuose. Įžengus į erdvę, žiūrovą įtraukia garsų ir daiktų įvairovė, kuri nuveda į nostalgijos persmelktas emocijas, suvokiant savo gyvenimo laikinumą:">The work speaks of human memories, immortalised in their accumulated things. Upon entering the space, the viewer was immersed in a variety of sounds and objects, which leads to emotions steeped in nostalgia and realisation of one's own transience:</p>
+    <p class="project-quote" data-en="Feel and forget, submerge and remember. What was accumulated, what is hidden, what is important and what is not. What you regret, what will not come back to you, what you will not embrace anymore. What kinds of emotions: pain, vulnerability, solitude, anger, euphoria, inspiration, intimacy. Everything fits in one box, sound and colour." data-lt="Pajausk ir užmiršk, pasinerk ir prisimink. Kas buvo sukaupta, kas paslėpta, kas svarbu, o kas ne. Ko gailiesi, nebesusigrąžinsi, nebeapkabinsi. Kokios emocijos: skausmas, pažeidžiamumas, vienatvė, pyktis, euforija, įkvėpimas, artumas. Viskas telpa į vieną dėžutę, garsą ir spalva.">Feel and forget, submerge and remember. What was accumulated, what is hidden, what is important and what is not. What you regret, what will not come back to you, what you will not embrace anymore. What kinds of emotions: pain, vulnerability, solitude, anger, euphoria, inspiration, intimacy. Everything fits in one box, sound and colour.</p>
   </div>
 
   <div class="video-module video-feature">
@@ -77,12 +80,13 @@
 
   <div class="text-module project-description">
     <p style="display:none">&nbsp;</p>
-    <p class="project-meta">Hills and Ravines &middot; 2023 &middot; Vilnius, Lithuania</p>
+    <p class="project-meta" data-en="Hills and Ravines &middot; 2023 &middot; Vilnius, Lithuania" data-lt="Kalnai ir griovos &middot; 2023 &middot; Vilnius, Lietuva">Hills and Ravines &middot; 2023 &middot; Vilnius, Lithuania</p>
   </div>
 
   <footer class="site-footer">
   </footer>
   <script>document.addEventListener('click',function(e){document.querySelectorAll('.dropdown-wrap').forEach(function(d){if(!d.contains(e.target))d.classList.remove('open')})});</script>
   <script src="js/dark-mode.js"></script>
+  <script src="js/lang-switch.js"></script>
 </body>
 </html>

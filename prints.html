@@ -12,27 +12,29 @@
   <!-- Mobile Nav -->
   <div class="mobile-nav" id="mobileNav">
     <button class="close-btn" onclick="document.getElementById('mobileNav').classList.remove('open')">&times;</button>
-    <a href="index.html">Home</a>
-    <a href="flames-to-dust-2023.html">Flames to dust, 2023</a>
+    <a href="index.html" data-en="Home" data-lt="Pagrindinis">Home</a>
+    <a href="under-the-skin-2026.html" data-en="Under the skin, 2026" data-lt="Po oda, 2026">Under the skin, 2026</a>
+    <a href="flames-to-dust-2023.html" data-en="Flames to dust, 2023" data-lt="Virsmas į dulkes, 2023">Flames to dust, 2023</a>
     <a href="thoughts-by-exchange-student-2022.html">Thoughts by exchange student, 2022</a>
-    <a href="artist-cv.html">Artist CV</a>
-    <a href="prints.html" class="active">Prints</a>
-    <a href="contacts.html">Contact</a>
+    <a href="artist-cv.html" data-en="Artist CV" data-lt="Menininko CV">Artist CV</a>
+    <a href="prints.html" class="active" data-en="Prints" data-lt="E-parduotuvė">Prints</a>
+    <a href="contacts.html" data-en="Contact" data-lt="Kontaktai">Contact</a>
   </div>
 
   <header class="site-header">
     <nav class="nav-container">
-      <a href="index.html">Home</a>
+      <a href="index.html" data-en="Home" data-lt="Pagrindinis">Home</a>
       <div class="dropdown-wrap nav-dropdown">
-        <span class="dropdown-toggle" onclick="this.parentElement.classList.toggle('open')">Artworks</span>
+        <span class="dropdown-toggle" onclick="this.parentElement.classList.toggle('open')" data-en="Artworks" data-lt="Meno darbai">Artworks</span>
         <div class="dropdown-menu">
-          <a href="flames-to-dust-2023.html">Flames to dust, 2023</a>
+          <a href="under-the-skin-2026.html" data-en="Under the skin, 2026" data-lt="Po oda, 2026">Under the skin, 2026</a>
+          <a href="flames-to-dust-2023.html" data-en="Flames to dust, 2023" data-lt="Virsmas į dulkes, 2023">Flames to dust, 2023</a>
           <a href="thoughts-by-exchange-student-2022.html">Thoughts by exchange student, 2022</a>
         </div>
       </div>
-      <a href="artist-cv.html">Artist CV</a>
-      <a href="prints.html" class="active">Prints</a>
-      <a href="contacts.html">Contact</a>
+      <a href="artist-cv.html" data-en="Artist CV" data-lt="Menininko CV">Artist CV</a>
+      <a href="prints.html" class="active" data-en="Prints" data-lt="E-parduotuvė">Prints</a>
+      <a href="contacts.html" data-en="Contact" data-lt="Kontaktai">Contact</a>
     </nav>
     <div class="hamburger-wrap" onclick="document.getElementById('mobileNav').classList.add('open')">
       <div class="hamburger"><i></i><i></i><i></i></div>
@@ -41,8 +43,8 @@
   <div class="header-placeholder"></div>
 
   <div class="cv-hero">
-    <h1>Prints</h1>
-    <p class="cv-tagline">Original screen prints</p>
+    <h1 data-en="Prints" data-lt="E-parduotuvė">Prints</h1>
+    <p class="cv-tagline" data-en="Original screen prints" data-lt="Originalūs šilkografijos darbai">Original screen prints</p>
   </div>
 
   <hr class="cv-divider">
@@ -55,9 +57,9 @@
       <div class="halftone-dot-layer halftone-key"></div>
     </div>
 
-    <h2 class="prints-headline">The print shop is still in progress, will be opened soon</h2>
+    <h2 class="prints-headline" data-en="The print shop is still in progress, will be opened soon" data-lt="E-parduotuvė dar ruošiama, netrukus bus atidaryta">The print shop is still in progress, will be opened soon</h2>
 
-    <p class="prints-teaser">Handmade screen prints, limited editions, and original works on paper and textile. Each piece made with care in small runs.</p>
+    <p class="prints-teaser" data-en="Handmade screen prints, limited editions, and original works on paper and textile. Each piece made with care in small runs." data-lt="Rankų darbo šilkografijos, riboti tiražai ir originalūs darbai ant popieriaus bei tekstilės. Kiekvienas kūrinys kruopščiai kuriamas nedideliais kiekiais.">Handmade screen prints, limited editions, and original works on paper and textile. Each piece made with care in small runs.</p>
 
   </div>
 
@@ -65,5 +67,6 @@
   </footer>
   <script>document.addEventListener('click',function(e){document.querySelectorAll('.dropdown-wrap').forEach(function(d){if(!d.contains(e.target))d.classList.remove('open')})});</script>
   <script src="js/dark-mode.js"></script>
+  <script src="js/lang-switch.js"></script>
 </body>
 </html>

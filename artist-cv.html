@@ -12,27 +12,29 @@
   <!-- Mobile Nav -->
   <div class="mobile-nav" id="mobileNav">
     <button class="close-btn" onclick="document.getElementById('mobileNav').classList.remove('open')">&times;</button>
-    <a href="index.html">Home</a>
-    <a href="flames-to-dust-2023.html">Flames to dust, 2023</a>
+    <a href="index.html" data-en="Home" data-lt="Pagrindinis">Home</a>
+    <a href="under-the-skin-2026.html" data-en="Under the skin, 2026" data-lt="Po oda, 2026">Under the skin, 2026</a>
+    <a href="flames-to-dust-2023.html" data-en="Flames to dust, 2023" data-lt="Virsmas į dulkes, 2023">Flames to dust, 2023</a>
     <a href="thoughts-by-exchange-student-2022.html">Thoughts by exchange student, 2022</a>
-    <a href="artist-cv.html" class="active">Artist CV</a>
-    <a href="prints.html">Prints</a>
-    <a href="contacts.html">Contact</a>
+    <a href="artist-cv.html" class="active" data-en="Artist CV" data-lt="Menininko CV">Artist CV</a>
+    <a href="prints.html" data-en="Prints" data-lt="E-parduotuvė">Prints</a>
+    <a href="contacts.html" data-en="Contact" data-lt="Kontaktai">Contact</a>
   </div>
 
   <header class="site-header">
     <nav class="nav-container">
-      <a href="index.html">Home</a>
+      <a href="index.html" data-en="Home" data-lt="Pagrindinis">Home</a>
       <div class="dropdown-wrap nav-dropdown">
-        <span class="dropdown-toggle" onclick="this.parentElement.classList.toggle('open')">Artworks</span>
+        <span class="dropdown-toggle" onclick="this.parentElement.classList.toggle('open')" data-en="Artworks" data-lt="Meno darbai">Artworks</span>
         <div class="dropdown-menu">
-          <a href="flames-to-dust-2023.html">Flames to dust, 2023</a>
+          <a href="under-the-skin-2026.html" data-en="Under the skin, 2026" data-lt="Po oda, 2026">Under the skin, 2026</a>
+          <a href="flames-to-dust-2023.html" data-en="Flames to dust, 2023" data-lt="Virsmas į dulkes, 2023">Flames to dust, 2023</a>
           <a href="thoughts-by-exchange-student-2022.html">Thoughts by exchange student, 2022</a>
         </div>
       </div>
-      <a href="artist-cv.html" class="active">Artist CV</a>
-      <a href="prints.html">Prints</a>
-      <a href="contacts.html">Contact</a>
+      <a href="artist-cv.html" class="active" data-en="Artist CV" data-lt="Menininko CV">Artist CV</a>
+      <a href="prints.html" data-en="Prints" data-lt="E-parduotuvė">Prints</a>
+      <a href="contacts.html" data-en="Contact" data-lt="Kontaktai">Contact</a>
     </nav>
     <div class="hamburger-wrap" onclick="document.getElementById('mobileNav').classList.add('open')">
       <div class="hamburger"><i></i><i></i><i></i></div>
@@ -48,34 +50,39 @@
       <span class="hero-ht hero-ht-y"></span>
       <span class="hero-ht hero-ht-k"></span>
     </h1>
-    <p class="cv-tagline">Printmaker &mdash; Digital Artist</p>
+    <p class="cv-tagline" data-en="Printmaker &mdash; Digital Artist" data-lt="Grafikė &mdash; Tarpdisciplininė menininkė">Printmaker &mdash; Digital Artist</p>
   </div>
 
   <hr class="cv-divider">
 
   <div class="cv-section">
-    <h2>Exhibitions</h2>
+    <h2 data-en="Exhibitions" data-lt="Parodos">Exhibitions</h2>
     <div class="cv-grid">
       <div class="cv-entry">
-        <p class="cv-institution">Hills and Ravines</p>
-        <p class="cv-meta">Vilnius, Lithuania &middot; 2023</p>
-        <p class="cv-detail"><a href="flames-to-dust-2023.html">Flames to dust</a> &mdash; Installation</p>
+        <p class="cv-institution" data-en="Vilnius Photography Gallery" data-lt="Vilniaus Fotografijos Galerija">Vilnius Photography Gallery</p>
+        <p class="cv-meta" data-en="Vilnius, Lithuania &middot; 2026" data-lt="Vilnius, Lietuva &middot; 2026">Vilnius, Lithuania &middot; 2026</p>
+        <p class="cv-detail" data-en="<a href=&quot;under-the-skin-2026.html&quot;>Under the skin</a> &mdash; Exhibition" data-lt="<a href=&quot;under-the-skin-2026.html&quot;>Under the skin</a> &mdash; Paroda"><a href="under-the-skin-2026.html">Under the skin</a> &mdash; Exhibition</p>
       </div>
       <div class="cv-entry">
-        <p class="cv-institution">Photography Exhibition</p>
-        <p class="cv-meta">Rovaniemi, Finland &middot; 2022</p>
-        <p class="cv-detail"><a href="thoughts-by-exchange-student-2022.html">Thoughts by exchange student</a> &mdash; Photobook</p>
-        <p class="cv-detail">Salla &mdash; Photo series</p>
+        <p class="cv-institution" data-en="Hills and Ravines" data-lt="FAMM katedros magistrantų baigiamoji paroda &quot;Kalnai ir griovos&quot;">Hills and Ravines</p>
+        <p class="cv-meta" data-en="Vilnius, Lithuania &middot; 2023" data-lt="Vilnius, Lietuva &middot; 2023">Vilnius, Lithuania &middot; 2023</p>
+        <p class="cv-detail" data-en="<a href=&quot;flames-to-dust-2023.html&quot;>Flames to dust</a> &mdash; Installation" data-lt="<a href=&quot;flames-to-dust-2023.html&quot;>Flames to dust</a> &mdash; Instaliacija"><a href="flames-to-dust-2023.html">Flames to dust</a> &mdash; Installation</p>
+      </div>
+      <div class="cv-entry">
+        <p class="cv-institution" data-en="Photo exhibitions" data-lt="Foto parodos">Photo exhibitions</p>
+        <p class="cv-meta" data-en="Rovaniemi, Finland &middot; 2022" data-lt="Rovaniemis, Suomija &middot; 2022">Rovaniemi, Finland &middot; 2022</p>
+        <p class="cv-detail" data-en="<a href=&quot;thoughts-by-exchange-student-2022.html&quot;>Thoughts by exchange student</a> &mdash; Photobook" data-lt="<a href=&quot;thoughts-by-exchange-student-2022.html&quot;>Thoughts by exchange student</a> &mdash; Foto knyga"><a href="thoughts-by-exchange-student-2022.html">Thoughts by exchange student</a> &mdash; Photobook</p>
+        <p class="cv-detail" data-en="Salla &mdash; Photo series" data-lt="Salla &mdash; Foto serija">Salla &mdash; Photo series</p>
       </div>
       <div class="cv-entry">
         <p class="cv-institution">Exit Strategy</p>
-        <p class="cv-meta">London, UK &middot; 2018</p>
-        <p class="cv-detail">FREEDOM, the irony &mdash; Installation</p>
+        <p class="cv-meta" data-en="London, UK &middot; 2018" data-lt="Londonas, JK &middot; 2018">London, UK &middot; 2018</p>
+        <p class="cv-detail" data-en="FREEDOM, the irony &mdash; Installation" data-lt="FREEDOM, the irony &mdash; Instaliacija">FREEDOM, the irony &mdash; Installation</p>
       </div>
       <div class="cv-entry">
         <p class="cv-institution">Symbiosis</p>
-        <p class="cv-meta">London, UK &middot; 2017</p>
-        <p class="cv-detail">Being &mdash; Installation</p>
+        <p class="cv-meta" data-en="London, UK &middot; 2017" data-lt="Londonas, JK &middot; 2017">London, UK &middot; 2017</p>
+        <p class="cv-detail" data-en="Being &mdash; Installation" data-lt="Being &mdash; Instaliacija">Being &mdash; Installation</p>
       </div>
     </div>
   </div>
@@ -83,22 +90,38 @@
   <hr class="cv-divider">
 
   <div class="cv-section">
-    <h2>Education</h2>
+    <h2 data-en="Education" data-lt="Išsilavinimas">Education</h2>
     <div class="cv-grid">
       <div class="cv-entry">
-        <p class="cv-institution">Vilnius Academy of Arts</p>
-        <p class="cv-meta">Vilnius, Lithuania &middot; 2021&ndash;2023</p>
-        <p class="cv-detail">MA Photography and Media Arts</p>
+        <p class="cv-institution" data-en="Vilnius Academy of Arts" data-lt="Vilniaus dailės akademija">Vilnius Academy of Arts</p>
+        <p class="cv-meta" data-en="Vilnius, Lithuania &middot; 2021&ndash;2023" data-lt="Vilnius, Lietuva &middot; 2021&ndash;2023">Vilnius, Lithuania &middot; 2021&ndash;2023</p>
+        <p class="cv-detail" data-en="MA Photography and Media Arts" data-lt="Fotografijos ir medijos menų magistras">MA Photography and Media Arts</p>
       </div>
       <div class="cv-entry">
-        <p class="cv-institution">University of Lapland</p>
-        <p class="cv-meta">Rovaniemi, Finland &middot; 2022</p>
-        <p class="cv-detail">Erasmus Exchange Program</p>
+        <p class="cv-institution" data-en="University of Lapland" data-lt="Laplandijos universitetas">University of Lapland</p>
+        <p class="cv-meta" data-en="Rovaniemi, Finland &middot; 2022" data-lt="Rovaniemis, Suomija &middot; 2022">Rovaniemi, Finland &middot; 2022</p>
+        <p class="cv-detail" data-en="Erasmus Exchange Program" data-lt="Erasmus mainų programa">Erasmus Exchange Program</p>
       </div>
       <div class="cv-entry">
-        <p class="cv-institution">Goldsmiths, University of London</p>
-        <p class="cv-meta">London, UK &middot; 2015&ndash;2018</p>
-        <p class="cv-detail">BSc Digital Arts Computing</p>
+        <p class="cv-institution" data-en="Goldsmiths, University of London" data-lt="Goldsmiths, Londono universitetas">Goldsmiths, University of London</p>
+        <p class="cv-meta" data-en="London, UK &middot; 2015&ndash;2018" data-lt="Londonas, JK &middot; 2015&ndash;2018">London, UK &middot; 2015&ndash;2018</p>
+        <p class="cv-detail" data-en="BSc Digital Arts Computing" data-lt="Skaitmeninio meno ir kompiuterijos bakalauras">BSc Digital Arts Computing</p>
+      </div>
+    </div>
+  </div>
+
+  <hr class="cv-divider">
+
+  <div class="cv-section cv-section--compact">
+    <h2 data-en="Artist Residencies" data-lt="Meno rezidencijos">Artist Residencies</h2>
+    <div class="cv-grid">
+      <div class="cv-entry">
+        <p class="cv-institution">Aviário Studio</p>
+        <p class="cv-meta" data-en="Ferreira do Zêzere, Portugal &middot; May 2024" data-lt="Ferreira do Zêzere, Portugalija &middot; 2024 Gegužė">Ferreira do Zêzere, Portugal &middot; May 2024</p>
+      </div>
+      <div class="cv-entry">
+        <p class="cv-institution" data-en="Artist residency VDA" data-lt="Meno rezidencija VDA">Artist residency VDA</p>
+        <p class="cv-meta" data-en="Hydra, Greece &middot; April 2023" data-lt="Hydra, Graikija &middot; 2023 Balandis">Hydra, Greece &middot; April 2023</p>
       </div>
     </div>
   </div>
@@ -107,5 +130,6 @@
   </footer>
   <script>document.addEventListener('click',function(e){document.querySelectorAll('.dropdown-wrap').forEach(function(d){if(!d.contains(e.target))d.classList.remove('open')})});</script>
   <script src="js/dark-mode.js"></script>
+  <script src="js/lang-switch.js"></script>
 </body>
 </html>
